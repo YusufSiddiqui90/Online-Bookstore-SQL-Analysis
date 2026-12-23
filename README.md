@@ -1,6 +1,7 @@
 # 📚 Online Bookstore – SQL Data Analysis Project
 
-<img width="820" height="547" alt="image" src=https://in.pinterest.com/pin/1107322627165321617/ />
+<img width="735" height="919" alt="#Bookstagram Your reading taste doesn’t have to…" src="https://github.com/user-attachments/assets/5d5d803d-bc4f-49f4-b2cb-1b6f57856980" />
+
 
 ## 📌 Project Overview
 
