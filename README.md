@@ -20,7 +20,8 @@ The project demonstrates practical SQL skills through database creation, table r
 
 ## 📱 Project Preview
 
-[![Online Bookstore Mobile Preview](images/ebook-store-mobile.webp)](images/ebook-store-mobile.webp)
+<img width="584" height="403" alt="Screenshot 2026-12-23 145719" src="https://github.com/user-attachments/assets/e3ae2cca-1856-4b19-aaff-00a34eed03e1" />
+
 
 ## 🗂️ Database Structure
 
