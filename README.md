@@ -20,7 +20,7 @@ The project demonstrates practical SQL skills through database creation, table r
 
 ## 📱 Project Preview
 
-<img width="1000" height="300" alt="Screenshot 2026-12-23 145719" src="https://github.com/user-attachments/assets/e3ae2cca-1856-4b19-aaff-00a34eed03e1" />
+<img width="700" height="350" alt="Screenshot 2026-12-23 145719" src="https://github.com/user-attachments/assets/e3ae2cca-1856-4b19-aaff-00a34eed03e1" />
 
 
 ## 🗂️ Database Structure
