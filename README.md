@@ -103,7 +103,7 @@ Some of the questions explored in this project:
 
 Data Analytics | SQL | Python | Power BI | Advanced Excel
 
-[LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/)
+[LinkedIn]https://www.linkedin.com/in/yusuf-siddiqui-227263371/ 
 
 ---
 
