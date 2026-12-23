@@ -1,6 +1,6 @@
 # 📚 Online Bookstore – SQL Data Analysis Project
 
-<img width="925" height="620" alt="971370213377436927" src="https://github.com/user-attachments/assets/29b22fd1-d120-48cb-a730-1ebaa51acd29" />
+<img width="1000" height="300" alt="971370213377436927" src="https://github.com/user-attachments/assets/29b22fd1-d120-48cb-a730-1ebaa51acd29" />
 
 
 
