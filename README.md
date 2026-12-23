@@ -1,6 +1,6 @@
 # 📚 Online Bookstore – SQL Data Analysis Project
 
-<img width="1000" height="300" alt="971370213377436927" src="https://github.com/user-attachments/assets/29b22fd1-d120-48cb-a730-1ebaa51acd29" />
+<img width="925" height="625" alt="971370213377436927" src="https://github.com/user-attachments/assets/29b22fd1-d120-48cb-a730-1ebaa51acd29" />
 
 
 
@@ -20,7 +20,7 @@ The project demonstrates practical SQL skills through database creation, table r
 
 ## 📱 Project Preview
 
-<img width="584" height="403" alt="Screenshot 2026-12-23 145719" src="https://github.com/user-attachments/assets/e3ae2cca-1856-4b19-aaff-00a34eed03e1" />
+<img width="1000" height="300" alt="Screenshot 2026-12-23 145719" src="https://github.com/user-attachments/assets/e3ae2cca-1856-4b19-aaff-00a34eed03e1" />
 
 
 ## 🗂️ Database Structure
